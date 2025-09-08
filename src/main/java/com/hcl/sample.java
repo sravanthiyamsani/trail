@@ -1,7 +1,16 @@
 package com.hcl;
 
 public class sample {
-    public static void main(String[] args) {
-        System.out.println("hello world");
+
+        public void printhello(){
+            System.out.println("hello");
+
     }
+    public void print(){
+        System.out.println("how are u");
+    }
+
+
+
+
 }
